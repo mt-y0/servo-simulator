@@ -1,0 +1,16 @@
+# secrets
+.env
+.env.*
+!.env.example
+# node / tooling
+node_modules/
+package-lock.json
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+# scratch
+/tmp/
+*.orig
